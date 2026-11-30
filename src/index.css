@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #013381;
+  --color-brand: #0b61a1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
